@@ -5,11 +5,11 @@ program endftables
 !
 ! Author    : Arjan Koning
 !
-! 2025-12-18: Current revision
+! 2026-12-30: Current revision
 !-----------------------------------------------------------------------------------------------------------------------------------
 !
 !   |-------------------------------------------------------|
-!   |                 ENDFTABLES-2.2                        |
+!   |                 ENDFTABLES-2.3                        |
 !   |                 Arjan Koning                          |
 !   |                                                       |
 !   | Email: A.Koning@iaea.org                              |
@@ -17,7 +17,7 @@ program endftables
 !
 ! MIT License
 !
-! Copyright (c) 2025 Arjan Koning
+! Copyright (c) 2026 Arjan Koning
 !
 ! Permission is hereby granted, free of charge, to any person obtaining a copy
 ! of this software and associated documentation files (the "Software"), to deal
@@ -147,5 +147,4 @@ program endftables
   call residual
   call production
 end program endftables
-! Copyright A.J. Koning 2025
-
+! Copyright A.J. Koning 2026
